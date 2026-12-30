@@ -1,0 +1,101 @@
+:root{--hoja:#143d23;--verde:#2e7d32;--lima:#c4ec6a;--sol:#ffc94a;--fondo:#000;--blanco:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{max-width:100%;overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font:400 1.05rem/1.6 Figtree,Arial,sans-serif;color:#fff;background:var(--fondo)}
+h1,h2,h3,.logo{font-family:"Bricolage Grotesque",Arial,sans-serif;line-height:1.1}
+h2{font-size:2.2rem;color:var(--lima);margin-bottom:24px}
+img{max-width:100%;height:auto}
+header{position:sticky;top:0;z-index:10;background:var(--hoja)}
+nav{max-width:1100px;margin:auto;padding:14px 24px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:center}
+.logo{color:var(--lima);text-decoration:none;font-size:1.2rem}
+.nav-links{display:flex;flex-wrap:wrap;gap:18px;list-style:none}
+.nav-links a{color:var(--blanco);text-decoration:none}
+#hero{background:var(--hoja);color:var(--blanco);padding:64px max(24px,calc(50% - 526px));display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:space-between}
+#hero>div:first-child{flex:1 1 320px}
+h1{font-size:clamp(2.6rem,7vw,4.6rem);margin-bottom:16px}
+#hero p{margin-bottom:24px;max-width:34ch}
+#hero .eslogan{font-size:1.4rem;font-weight:700;color:var(--sol)}
+.sol{width:260px;height:260px;margin:auto;border-radius:50%;background:var(--sol);color:var(--hoja);display:grid;place-content:center;text-align:center;box-shadow:0 0 0 22px #ffc94a33,0 0 0 46px #ffc94a1a}
+.sol strong{font:800 5rem/1 "Bricolage Grotesque",sans-serif}
+.cta-button,.btn-enviar,.btn-detalle{display:inline-block;border:0;border-radius:999px;padding:12px 26px;font:700 1rem Figtree,sans-serif;background:var(--lima);color:var(--hoja);text-decoration:none;cursor:pointer}
+.btn-detalle,.btn-enviar{background:var(--verde);color:var(--blanco)}
+:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
+.seccion{max-width:1100px;margin:auto;padding:64px 24px}
+.productos-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:24px}
+.productos-card{background:#161616;color:#fff;border-radius:24px;padding:16px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.productos-card img{width:100%;height:220px;object-fit:cover;border-radius:16px}
+.destacada{grid-column:1/-1;background:var(--lima);color:var(--hoja)}
+.destacada img{height:340px}
+.precio{font-weight:700;color:var(--lima)}
+.destacada .precio{color:var(--hoja)}
+.descripcion{flex:1}
+#nosotros{background:var(--lima);color:var(--hoja);padding:56px 24px;display:flex;flex-wrap:wrap;gap:32px;justify-content:center;align-items:center}
+#nosotros h2{color:var(--hoja)}
+#nosotros img{width:180px;border-radius:50%}
+#nosotros div{max-width:520px;min-width:0;flex:1 1 260px}
+iframe{display:block;width:100%;height:320px;border:0;border-radius:24px;margin:20px 0}
+form#form-contacto{display:grid;gap:16px;max-width:560px}
+label{display:grid;gap:6px;font-weight:600}
+select,input,textarea{font:inherit;max-width:100%;padding:12px 14px;border:1px solid #9bb59f;border-radius:12px;background:#161616;color:#fff}
+input[type=checkbox]{width:18px;height:18px;padding:0;border-radius:4px;accent-color:var(--verde);cursor:pointer}
+footer{background:var(--hoja);color:var(--blanco);text-align:center;padding:32px 16px 100px}
+footer a{color:var(--lima)}
+.whatsapp-flotante{position:fixed;right:16px;bottom:16px;background:#25d366;color:#082b14;padding:14px 20px;border-radius:999px;font-weight:700;text-decoration:none;box-shadow:0 6px 18px #0004}
+dialog{margin:auto;width:min(440px,92vw);border:0;border-radius:24px;padding:24px;text-align:center;background:#161616;color:#fff}
+dialog::backdrop{background:#0009}
+dialog img{width:100%;height:220px;object-fit:cover;border-radius:16px}
+dialog p{margin-bottom:12px}
+.cerrar-modal{display:block;margin:0 0 8px auto;border:0;background:none;color:#fff;font-size:1.8rem;cursor:pointer}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.productos-card label{width:100%;grid-template-columns:minmax(0,1fr)}
+.productos-card select{width:100%;min-width:0}
+/* Consentimiento, enlaces legales y cookies */
+[hidden]{display:none!important}
+.legal{max-width:70ch;margin:auto;padding:1.5rem 24px;line-height:1.6;overflow-wrap:anywhere}
+label.casilla{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+label.casilla input{margin-top:6px;flex:none}
+.casilla a,main a:not([class]){color:var(--lima)}
+.enlaces-legales{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:center;margin:12px 0}
+.enlaces-legales button{font:inherit;background:none;border:0;color:var(--lima);text-decoration:underline;cursor:pointer}
+.panel-cookies{position:fixed;left:0;right:0;bottom:0;z-index:9999;max-height:80vh;overflow:auto;padding:16px 24px;background:#161616;color:#fff;border-top:3px solid var(--lima)}
+.panel-cookies a{color:var(--lima)}
+.panel-cookies p{overflow-wrap:anywhere}
+.panel-cookies button{margin:8px 8px 0 0}
+/* Tamaños adaptados a laptop y celular */
+@media (max-width:1100px){
+  #hero{padding:48px 24px}
+  .sol{width:220px;height:220px;box-shadow:0 0 0 18px #ffc94a33,0 0 0 36px #ffc94a1a}
+  .sol strong{font-size:4rem}
+  .destacada img{height:280px}
+}
+@media (max-width:640px){
+  html{scroll-padding-top:96px}
+  nav{padding:10px 16px;gap:8px}
+  .logo{flex:1 1 100%;font-size:1.05rem}
+  .nav-links{flex:1 1 100%;justify-content:space-between;gap:6px;font-size:.9rem}
+  h2{font-size:1.7rem;margin-bottom:18px}
+  h1{font-size:clamp(2rem,9vw,2.6rem)}
+  #hero{padding:40px 16px;gap:24px}
+  #hero p{margin-bottom:18px}
+  .sol{width:min(190px,58vw);height:min(190px,58vw);box-shadow:0 0 0 12px #ffc94a33,0 0 0 24px #ffc94a1a}
+  .sol strong{font-size:3rem}
+  .seccion{padding:44px 16px}
+  .productos-grid{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px}
+  .productos-card{border-radius:18px;padding:12px}
+  .productos-card img{height:180px}
+  .destacada img{height:210px}
+  #nosotros{padding:40px 16px;gap:20px}
+  #nosotros img{width:130px}
+  iframe{height:240px;margin:16px 0}
+  .legal{padding:1.25rem 16px}
+  .panel-cookies{padding:14px 16px}
+  .panel-cookies button{padding:10px 18px;font-size:.9rem}
+  .whatsapp-flotante{right:12px;bottom:12px;padding:12px 16px;font-size:.9rem}
+  dialog{padding:18px}
+}
+@media (max-width:360px){
+  .nav-links{font-size:.82rem;gap:4px}
+  .sol{width:min(160px,52vw);height:min(160px,52vw)}
+  .sol strong{font-size:2.5rem}
+}
